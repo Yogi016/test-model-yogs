@@ -1,0 +1,10 @@
+﻿ultralytics==8.3.0
+streamlit>=1.33
+watchdog>=3.0
+pillow
+pandas
+numpy
+matplotlib
+opencv-python
+# rasterio disarankan pasang via conda:
+# conda install -c conda-forge rasterio
